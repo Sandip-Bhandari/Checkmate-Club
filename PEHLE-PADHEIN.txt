@@ -1,0 +1,14 @@
+CHECKMATE CLUB
+
+GAME CHALANA: 1-upload-this/index.html par double-click karein (AI aur 2 player mode).
+
+CRAZYGAMES UPLOAD: developer.crazygames.com/games par sirf 1-upload-this/index.html upload karein.
+Covers aur videos 2-covers-videos folder mein hain. Poora zip upload NA karein.
+
+ONLINE (friend code, random, chat, voice):
+1. 3-online-server folder ko GitHub par daalein aur Render par Web Service banayein
+   (build: npm install, start: npm start).
+2. 1-upload-this/index.html mein ye line badlein:
+   window.CHECKMATE_SERVER = 'wss://aapka-naam.onrender.com';
+3. index.html dobara upload karein.
+Baaki details: 3-online-server/README.md
